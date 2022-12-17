@@ -13,5 +13,5 @@ Designed to help new users understand, use and contribute to the application.<br
    * Compression - **NYI**
 * ### Contribution Methods
    * Module Development (e.g Compression or Bit packing Implementation)
-   * UI Suggestions (Programming doesn't not equate good UI, suggestions are needed and welcome)
+   * [UI Suggestion](https://github.com/Muddykat-tech/Silmat-Auki/wiki/UI-Suggestions) (Programming doesn't not equate good UI, suggestions are needed and welcome)
    * Code Corrections and Optimizations (I've been coding a long time, but I'm far from perfect, any and all corrections/optimizations are welcome!)
