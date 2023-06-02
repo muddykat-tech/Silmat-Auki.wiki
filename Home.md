@@ -6,6 +6,7 @@ Designed to help new users understand, use and contribute to the application.<br
 **NYI** - Not yet Implemented
 * ### Application Visualization Methods
    * Visual - **WIP**
+   * Data Import - **NYI** - Specifically importing of data in non raw formats (trigrams and ascii or others).
    * Basic Trigrams - **WIP**
    * Cipher - **NYI**
    * Frequency Analysis - **NYI**
